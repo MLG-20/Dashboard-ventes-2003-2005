@@ -198,3 +198,4 @@ L'application se lancera sur `http://localhost:8501`
 Ce projet démontre la capacité à concevoir une solution analytique production-ready intégrant données, architecture logicielle et expérience utilisateur.
 
 ---
+# Dashboard-ventes-2003-2005
